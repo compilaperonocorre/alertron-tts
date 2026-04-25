@@ -32,7 +32,6 @@ Enruta alertas por prioridad (`P1/P2/P3`) vía Redis, sintetiza mensajes TTS, ge
 - 🌐 Recomendado: Nginx/Caddy + TLS para los puertos expuestos
 - 📜 Runbook completo en [`docs/OPS_RUNBOOK.md`]
 
-## 📄 Licencia
-MIT License. Ver [`LICENSE`](LICENSE) para detalles.
+
 -
 <img width="975" height="892" alt="AlertronTTSDashboard" src="https://github.com/user-attachments/assets/912ff763-ebe3-4fe4-98a3-87cbc7a1ed05" />
